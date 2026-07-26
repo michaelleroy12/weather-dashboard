@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Meta Tags -->
+    <meta name="description"
+          content="Real-Time Weather Dashboard using Fetch API and JavaScript">
+
+    <meta name="keywords"
+          content="Weather Dashboard, JavaScript, REST API, Fetch API">
+
+    <meta name="author"
+          content="MICHAEL LEROY">
+
+    <title>Weather Dashboard</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Main Container -->
+    <div class="container">
+
+        <h1>🌦 Weather Dashboard</h1>
+
+        <p class="subtitle">
+            Get real-time weather information for any city.
+        </p>
+
+        <!-- Search Box -->
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="city"
+                placeholder="Enter City Name">
+
+            <button id="searchBtn">
+                Search
+            </button>
+
+        </div>
+
+        <!-- Weather Card -->
+        <div class="weather-card">
+
+            <h2 id="cityName">
+                City Name
+            </h2>
+
+            <img
+                id="weatherIcon"
+                src=""
+                alt="Weather Icon">
+
+            <h3 id="weatherType">
+                Weather
+            </h3>
+
+            <div class="weather-info">
+
+                <p>
+                    🌡 Temperature :
+                    <span id="temperature">--</span> °C
+                </p>
+
+                <p>
+                    💧 Humidity :
+                    <span id="humidity">--</span> %
+                </p>
+
+                <p>
+                    💨 Wind Speed :
+                    <span id="wind">--</span> km/h
+                </p>
+
+                <p>
+                    🤗 Feels Like :
+                    <span id="feelsLike">--</span> °C
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- Error Message -->
+        <p id="error"></p>
+
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
